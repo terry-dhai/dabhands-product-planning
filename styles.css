@@ -10,3 +10,14 @@ main:focus{outline:none}.proposal-copy{margin-top:12px}.roadmap{display:grid;gri
 @media(max-width:900px){.roadmap{grid-template-columns:1fr 1fr}.roadmap-step:nth-child(2){border-right:0}.roadmap-step:nth-child(3){padding-left:0;border-top:1px solid var(--line)}.roadmap-step:nth-child(4){border-top:1px solid var(--line)}}
 @media(max-width:680px){.cap-body{grid-template-columns:1fr;gap:22px}.roadmap-step{padding:20px 16px 20px 0}.roadmap-step+.roadmap-step{padding-left:16px}.roadmap-step:nth-child(3){padding-left:0}.roadmap-step h3{font-size:1.1rem}.roadmap-step p{font-size:.95rem}.capability-detail summary{gap:14px}.capability-detail summary strong{font-size:1.1rem}}
 @media print{.capability-detail>.cap-body{display:grid}.disclosure{display:none}}
+
+/* Confirmed collaboration scenarios, distinct from architecture proposals. */
+.confirmed-label{display:inline-block;color:#204c91;background:#e5edfb;border:1px solid #abc1e5;border-radius:5px;padding:5px 10px;font-size:.875rem}
+.matrix-entry{padding:24px;background:#eef3fb;border-left:3px solid var(--blue);margin-bottom:36px}.matrix-entry p{margin-top:14px;color:var(--muted)}
+.matrix-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:26px}.matrix-group-link{display:block;padding:22px 0;border-top:2px solid var(--ink)}.matrix-group-link p{margin:12px 0;color:var(--muted)}
+.matrix-status{margin-bottom:32px}.matrix-status p{margin-top:16px;max-width:850px;color:var(--muted)}
+.scene-number{display:inline-block;font-size:.875rem;letter-spacing:.03em;color:var(--blue);margin-right:12px;vertical-align:middle}.matrix-body{padding-bottom:28px}.matrix-body .cap-body{padding-bottom:20px}
+.scene-context{margin:0;padding:16px 20px;background:#edf2f7;display:grid;gap:14px}.scene-context>div{display:grid;grid-template-columns:80px 1fr;gap:16px}.scene-context dt{font-weight:600;color:var(--ink)}.scene-context dd{margin:0;color:var(--muted)}.scene-link{font-size:.875rem}
+.matrix-rules{display:grid;gap:26px;margin-top:28px;max-width:880px}.matrix-rules p{margin-top:10px;color:var(--muted)}.scenario-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.scenario-links a{padding:10px 14px;border:1px solid var(--line);border-radius:5px;color:var(--blue);font-size:1rem}
+@media(max-width:680px){.matrix-groups{grid-template-columns:1fr;gap:10px}.scene-context>div{grid-template-columns:1fr;gap:4px}.scene-context{padding:16px}.scene-number{margin-right:9px}.matrix-list summary strong{display:block}.matrix-entry{padding:20px}}
+@media print{.matrix-scene>.matrix-body{display:block}.scene-link{display:none}}
